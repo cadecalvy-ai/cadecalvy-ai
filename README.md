@@ -23,6 +23,7 @@ Python · SQL · JavaScript · HTML/CSS · Git · APIs · AI/LLMs (Claude)
 
 | Project | What it does | Tech |
 |---|---|---|
+| **Illustration Request Generator** *(Chrome extension, code private)* | Paste an advisor's email, right-click it, or just say the request out loud; it pulls out the client, age, state, premium, carrier and product (typos and all), asks only for what's missing, and pre-fills the annuity illustration request form. Splits multi-client emails into separate requests, keeps product names current with a weekly sync, and never hits submit | JavaScript, Chrome extension (MV3), Claude |
 | **New Writer Alert Automation** | Finds newly-credited writers, pulls their profile and production data, researches them online, and drafts a formatted recognition email — stopping just short of hitting send | Python, Playwright, Claude |
 | **[Advisor Launch ; Numbers Site](https://why-advisor-launch.netlify.app/)** | External-facing: rebuilds a scrubbed, shareable stats site from cohort/production spreadsheets — attendance tracking, premium/AUM charts, days-to-first-case metrics | Python, HTML/CSS/JS |
 | **Advisor Launch ; Internal Ops Console** *(private, not linked)* | Internal companion to the Numbers Site: live attendee roster with real pods/uplines, attendance and reward-threshold tracking, AI-summarized call notes, and one-click recognition/reminder email drafts for staff | Python, JavaScript |
